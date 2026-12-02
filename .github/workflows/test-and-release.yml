@@ -32,6 +32,7 @@ jobs:
       - uses: ioBroker/testing-action-check@v1
         with:
           node-version: '24.x'
+          install-command: 'npm ci && cd src-widgets && npm ci'
           lint: true
 
   # Runs adapter tests on all supported node versions and OSes

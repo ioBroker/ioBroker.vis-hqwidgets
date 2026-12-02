@@ -18,7 +18,7 @@
         "react-dom": "^19.3.1",
         "rollup": "^4.68.8",
         "typescript": "^6.0.3",
-        "vite": "^8.2.2",
+        "vite": "^8.3.8",
         "vite-plugin-top-level-await": "^1.6.0"
     },
     "scripts": {

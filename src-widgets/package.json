@@ -10,7 +10,7 @@
     },
     "devDependencies": {
         "@iobroker/types": "^7.2.5",
-        "@types/node": "^26.4.1",
+        "@types/node": "^26.6.10",
         "@types/react": "^19.3.1",
         "@types/react-dom": "^19.2.7",
         "esbuild": "^0.28.2",

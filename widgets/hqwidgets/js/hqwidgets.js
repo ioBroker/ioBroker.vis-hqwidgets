@@ -2325,9 +2325,21 @@ vis.binds.hqwidgets = {
             $od.parent().addClass('odometer-leading');
         }
 
+        // Odometer stops updating if it once gets NaN, so always pass a valid number
+        function toOdoNumber(v) {
+            if (typeof v === 'string') {
+                v = v.replace(',', '.');
+            }
+            const n = parseFloat(v);
+            return Number.isFinite(n) ? n : 0;
+        }
+
+        const initialValue =
+            (oid && oid !== 'nothing_selected' ? toOdoNumber(vis.states[`${oid}.val`]) : 0) * factor + max;
+
         const od = new Odometer({
             el: $od[0],
-            value: (vis.states[`${oid}.val`] || 0) * factor + max,
+            value: initialValue,
             duration: parseInt(data.duration, 10) || 3000,
             theme: data.style || 'car',
             format: format,
@@ -2335,9 +2347,9 @@ vis.binds.hqwidgets = {
 
         if (oid && oid !== 'nothing_selected') {
             vis.states.bind(`${oid}.val`, function (e, newVal) {
-                od.update(parseFloat(newVal) * factor + max);
+                od.update(toOdoNumber(newVal) * factor + max);
             });
-            od.update(parseFloat(vis.states[`${oid}.val`]) * factor + max);
+            od.update(initialValue);
         } else {
             od.update(max);
         }

@@ -36,6 +36,9 @@ Every widget with its settings and screenshots: [English](docs/en/README.md) | [
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Fixed NaN in Odometer widget on first load (#133)
+
 ### 1.7.0 (2026-12-02)
 * (bluefox) All widgets were ported to vis-2 as React widgets, without any jQuery based library
 * (bluefox) The vis-2 palette shows a sharp preview and a short description for every widget

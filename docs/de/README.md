@@ -165,7 +165,7 @@ Ein Klick neben den Dialog schließt ihn.
 Ein runder Knopf für einen Schalter oder eine Lampe. Ein Klick wechselt zwischen *Aus-Wert* und *An-Wert*. Im Bild
 von links nach rechts: aus, an, an mit beiden Beschriftungen und der Zeit der letzten Änderung, und ein eckiges Widget
 mit Beschriftung. Die Form kommt aus dem Stil des Widgets. Der Standard `border-radius: 64px` macht es rund. Für ein
-Rechteck entfernen oder verkleinern Sie ihn.
+Rechteck setzen Sie ihn auf `0px` oder verkleinern ihn.
 
 **Bedienung**
 

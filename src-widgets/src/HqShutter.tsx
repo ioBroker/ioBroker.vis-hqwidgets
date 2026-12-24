@@ -254,8 +254,8 @@ export default class HqShutter extends Generic<HqShutterRxData, HqShutterState> 
                 },
             ],
             visDefaultStyle: {
-                width: 120,
-                height: 100,
+                width: 64,
+                height: 64,
                 position: 'absolute',
             },
             visPrev: 'widgets/vis-2-widgets-hqwidgets/img/prev_shutter.svg',

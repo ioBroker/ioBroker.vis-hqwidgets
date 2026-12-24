@@ -897,7 +897,8 @@ export default abstract class HqButtonBase<
             <div
                 ref={this.refRoot}
                 className={this.getRootClass()}
-                style={{ borderRadius: (this.state.rxStyle?.['border-radius'] as string) || undefined }}
+                // `props.style` has the default radius if none is stored in the project
+                style={{ borderRadius: (this.state.rxStyle?.['border-radius'] as string) || props.style.borderRadius }}
                 onPointerEnter={() => this.setState({ hovered: true })}
                 onPointerLeave={() => this.setState({ hovered: false })}
             >
